@@ -1,0 +1,7 @@
+.gradle
+.idea
+.intellijPlatform
+.run
+build/
+*.iml
+CLAUDE.md
